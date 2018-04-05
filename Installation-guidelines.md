@@ -1,17 +1,14 @@
 ## Install CUDA (only if GPU available)
 
 - download cuda 9.0: https://developer.nvidia.com/cuda-90-download-archive
-- downlad cudnn for 9.0 [v.7.11] - Linux version
-- Run file .run - bash XXX
-
+- download cudnn for cuda 9.0 [v.7.11] - Linux version
+- run file `.run`
 - update `.bashrc`
-
-```
-export CUDA_HOME=/usr/local/cuda-9.0
-export PATH=$CUDA_HOME/bin:$CUDA_HOME/extras/CUPTI/include:$PATH
-export LD_LIBRARY_PATH=$CUDA_HOME/lib64:$CUDA_HOME/extras/CUPTI/lib64
-```
-
+  ```
+  export CUDA_HOME=/usr/local/cuda-9.0
+  export PATH=$CUDA_HOME/bin:$CUDA_HOME/extras/CUPTI/include:$PATH
+  export LD_LIBRARY_PATH=$CUDA_HOME/lib64:$CUDA_HOME/extras/CUPTI/lib64
+  ```
 - move include + lib64 libraires to `$CUDA_HOME/include/bin` and `$CUDA_HOME/lib64`
 
 ## Install Keras + TensorFlow in virtual environment with `conda`
